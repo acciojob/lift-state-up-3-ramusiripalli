@@ -1,1 +1,23 @@
+.parent {
+  background-color: chartreuse;
+  padding: 20px;
+  width: 500px;
+  font-family: sans-serif;
+}
 
+.child1 {
+  background-color: #d25400;
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+.child2 {
+  background-color: #ffd700;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
